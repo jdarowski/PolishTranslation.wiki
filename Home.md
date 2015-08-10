@@ -1,23 +1,25 @@
-##Interested in contributing to TOS translations? 
+##Zainteresowany udziałem w tłumaczeniu ToS?
 
-Here's a quick guide on [**How to Contribute**](https://github.com/Treeofsavior/EnglishTranslation/wiki/1.%20How%20to%20Contribute).
+Tutaj znajdziesz krótki poradnik o tym [**Jak współpracować**](https://github.com/Treeofsavior/EnglishTranslation/wiki/1.%20How%20to%20Contribute).
 
-Check the [**Reference**](https://github.com/Treeofsavior/EnglishTranslation/wiki/2.%20Reference) on the right for terms used in TOS.
+Sprawdź [**Referencję**](https://github.com/Treeofsavior/EnglishTranslation/wiki/2.%20Reference) po prawej, by wybrać odpowiednie tłumaczenia dla danych słów. 
 
-For the meantime, please use the [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) menu on the right to for discussions, suggestions, and feedbacks.
+W międzyczasie, użyj menu [**Zagadnień**](https://github.com/jdarowski/PolishTranslation/issues) w celu rozpoczęcia dyskusji, zamieszczenia sugestii lub informacji zwrotnej.
+
+### Przypomnienie :
+
+ **NIGDY NIE ZMIENIAJ** kodów linii (np.: QUEST_LV_0100_20150312_000501, ETC_20150312_000501)
+
+* Tag "{nl}" umieszcza w tekście nową linię. Jeśli tłumaczenie jest zbyt długie, możesz użyć {nl} żeby zmienić linię tam, gdzie to konieczne.
+
+* Dla tłumaczeń odnoszących się do nazw własnych (klas, przedmiotów, potworów itp.):
+
+    * Traktuj je jak rzeczowniki i użyj wielkiej litery na początku każdego słowa. (przykład: Kostium górala -> Kostium Górala).
+    * Jeśli tylko to możliwe, nazwy powinny być krótkie, żeby się mieściły w UI.
+    * Możesz używać [**Zagadnień**](https://github.com/jdarowski/PolishTranslation/issues) żeby sugerować zmiany nazw w referencji.
 
 
 
-### Reminders : 
 
-* **PLEASE DO NOT CHANGE** the lines codes (ex: QUEST_LV_0100_20150312_000501, ETC_20150312_000501)
-
-* The tag '{nl}' starts the translations on a new line. If the translations of a line is too long, you may use {nl} to change lines where necessary.
-
-* For translations that refer to names (classes, items, monsters, etc) :
-  * Please treat them as proper nouns and use uppercase for the first letter of each word. 
-    (example: Highlander costume -> Highlander Costume)
-  * As much as possible, please keep the names short to fit in UI.
-  * You may use [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) to suggest changes for names in the reference.
 
  
