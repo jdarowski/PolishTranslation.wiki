@@ -1,16 +1,16 @@
 ##[[Home]]
   * [Jak wziąć udział](1. Jak wziąć udział)
-  * [Guidelines](Guidelines)
-  * [Reference](2. Reference)
-    * [Class](2.1. Class)
-    * [Map](2.2. Map)
-    * [Equipment](2.3. Equipment)
-    * [Item](2.4. Item)
-    * [Recipe](2.5. Recipe)
-    * [Costume](2.6. Costume)
-    * [Companion Item](2.7. Companion Item)
-    * [Names](2.8. Names)
-    * [Boss Monsters](2.9. Boss Monsters)
+  * [Wskazówki](Wskazówki)
+  * [Referencja](2. Referencja)
+    * [Klasy](2.1. Klasy)
+    * [Mapy](2.2. Mapy)
+    * [Wyposażenie](2.3. Wyposażenie)
+    * [Przedmioty](2.4. Przedmioty)
+    * [Schematy](2.5. Schematy)
+    * [Kostiumy](2.6. Kostiumy)
+    * [Przedmioty kompana](2.7. Przedmioty kompana)
+    * [Imiona](2.8. Imiona)
+    * [Bossowie](2.9. Bossowie)
 
 
  
