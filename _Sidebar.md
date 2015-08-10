@@ -1,5 +1,5 @@
 ##[[Home]]
-  * [How to Contribute](1. How to Contribute)
+  * [Jak wziąć udział](1. Jak wziąć udział)
   * [Guidelines](Guidelines)
   * [Reference](2. Reference)
     * [Class](2.1. Class)
