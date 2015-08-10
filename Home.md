@@ -1,6 +1,6 @@
 ##Zainteresowany udziałem w tłumaczeniu ToS?
 
-Tutaj znajdziesz krótki poradnik o tym [**Jak współpracować**](https://github.com/Treeofsavior/EnglishTranslation/wiki/1.%20How%20to%20Contribute).
+Tutaj znajdziesz krótki poradnik o tym [**Jak wziąć udział**](1. Jak wziąć udział).
 
 Sprawdź [**Referencję**](https://github.com/Treeofsavior/EnglishTranslation/wiki/2.%20Reference) po prawej, by wybrać odpowiednie tłumaczenia dla danych słów. 
 
