@@ -1,6 +1,7 @@
 ##[[Home]]
   * [Jak wziąć udział](1. Jak wziąć udział)
   * [Wskazówki](Wskazówki)
+  * [Szczególne właściwości języka polskiego](Szczególne-właściwości-języka-polskiego)
   * [Referencja](2. Referencja)
     * [Klasy](2.1. Klasy)
     * [Mapy](2.2. Mapy)
